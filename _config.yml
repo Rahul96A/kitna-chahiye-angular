@@ -1,0 +1,10 @@
+title: "kitna-chahiye-angular"
+exclude:
+  - ".gitignore"
+  - "README.md"
+  - "angular.json"
+  - "package-lock.json"
+  - "package.json"
+  - "src"
+  - "tsconfig.app.json"
+  - "tsconfig.json"
