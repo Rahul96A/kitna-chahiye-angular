@@ -59,7 +59,7 @@ h1,h2,h3 { font-family: "Space Grotesk", sans-serif; }
 }
 </style></head><body><app-root><p style="font:18px system-ui;margin:10vh auto;text-align:center">Loading Kitna Chahiye…</p></app-root><script type="module">
 try {
-const req=await fetch('./planner.txt');
+const req=await fetch('./planner.txt?v=23c7bdf',{cache:'no-cache'});
 if(!req.ok)throw new Error('The browser bundle was unavailable.');
 const bytes=Uint8Array.from(atob((await req.text()).trim()),c=>c.charCodeAt(0));
 const input=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
